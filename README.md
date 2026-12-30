@@ -26,3 +26,7 @@
   <img src="tools.svg" width="100%" alt="Tools I use: Java, TypeScript, React, Next.js, Node.js, MongoDB, SQL, Git">
 </p>
 
+<p align="center"><img width="100%" src="fish.svg" alt="A fish eats dots on days without contributions"></p>
+
+<p align="center"><img width="100%" src="city-3d.svg" alt="My contribution calendar as a 3D city"></p>
+<!-- Replaces profile/city-3d.svg in the original layout. -->
